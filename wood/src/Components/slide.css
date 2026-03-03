@@ -1,0 +1,24 @@
+.marquee-container {
+  background-color: #080101;
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 12px 0;
+}
+
+.marquee-track {
+  display: inline-flex;
+  animation: marquee 10s linear infinite;
+}
+
+.marquee-track span {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  padding-right: 20px;
+  text-transform: lowercase;
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

@@ -1,0 +1,20 @@
+.ht {
+  color: #000;
+  font-size: clamp(3rem, 20vw, 400px);
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  margin-right: 9rem;
+  padding-right:6rem;
+}
+
+
+
+#craft1{
+  left: 350px;
+  top: -200px;
+}
+#craft2{
+   left: 570px;
+   bottom: -190px;
+}
